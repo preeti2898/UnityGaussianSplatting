@@ -1,13 +1,13 @@
 # Gaussian Splat Character Game
 
 A small Unity game where the playable character is a 3D Gaussian splat of myself.
-Created by ____ for the course project "Create a game character using yourself".
+Created by Preeti Sagar for the course project "Create a game character using yourself".
 
 ## What it is
 I scanned myself with the Scaniverse app, cleaned the splat in SuperSplat, and loaded it into Unity as the player. You move with the arrow keys and collect 7 coins in 60 seconds. If you fall off the floor, you lose.
 
 ## How to run it
-1. Install Unity 6000.0 or newer (I used: ____).
+1. Install Unity 6000.0.
 2. Open the folder `projects/GaussianExample-URP` as a Unity project.
 3. Open the scene `GSTestScene` and press Play.
 4. The character splat file is `Assets/StreamingAssets/Cropped-Character-Floor-Rem.ply`.
